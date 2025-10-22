@@ -11,3 +11,15 @@ Welcome to the Client-Past-Campaigns wiki!
 ![Confidence_320x100](https://github.com/user-attachments/assets/bacc32f7-cb58-4671-87c4-a8a8cb96195a)
 ![Campaign_320x100](https://github.com/user-attachments/assets/78fb55ea-bb2c-4967-a35c-8ce43de16427)
 ![Assessment_320x100](https://github.com/user-attachments/assets/511b4172-83b1-4311-875c-773413671cdc)
+![churchlawyers-afraid-320x100](https://github.com/user-attachments/assets/ab86b460-e941-47b6-a7c3-f76cbd4da53c)
+<img width="320" height="100" alt="churchlawyers-david-320x100" src="https://github.com/user-attachments/assets/82c48b72-94d5-4adb-831b-02cad58c95a2" />
+![churchlawyers-experts-320x100](https://github.com/user-attachments/assets/babeb085-6c45-44b6-8811-e7768da5f1f7)
+<img width="320" height="100" alt="churchlawyers-guiding-320x100" src="https://github.com/user-attachments/assets/82d5940c-86cd-4f72-af82-fcdba02bba7e" />
+![churchlawyers-hiring-320x100](https://github.com/user-attachments/assets/06166ecb-f445-4e26-89ba-989c26de7f92)
+<img width="320" height="100" alt="churchlawyers-hurt-320x100" src="https://github.com/user-attachments/assets/4724252b-ac5a-4b98-8c75-c4c5970c525e" />
+<img width="320" height="100" alt="churchlawyers-matters-320x100" src="https://github.com/user-attachments/assets/7443d822-21af-4d3d-bd18-37c2bc808984" />
+![churchlawyers-mission-320x100](https://github.com/user-attachments/assets/99604ba8-6b7e-40e0-8bea-73d57a58b05a)
+![churchlawyers-peace-320x100](https://github.com/user-attachments/assets/8e325dd2-3f59-490e-808c-5aa9b212200d)
+<img width="320" height="100" alt="churchlawyers-proactive-320x100" src="https://github.com/user-attachments/assets/c3283930-a489-45c0-b0cb-3da3723fea86" />
+![churchlawyers-resource-320x100](https://github.com/user-attachments/assets/7537fddb-fc7d-47c7-80b5-fff608201d4c)
+<img width="320" height="100" alt="churchlawyers-resource-320x100" src="https://github.com/user-attachments/assets/f51a780c-d262-454a-b5d4-9f6686e9771e" />
