@@ -21,5 +21,31 @@ Welcome to the Client-Past-Campaigns wiki!
 ![churchlawyers-mission-320x100](https://github.com/user-attachments/assets/99604ba8-6b7e-40e0-8bea-73d57a58b05a)
 ![churchlawyers-peace-320x100](https://github.com/user-attachments/assets/8e325dd2-3f59-490e-808c-5aa9b212200d)
 <img width="320" height="100" alt="churchlawyers-proactive-320x100" src="https://github.com/user-attachments/assets/c3283930-a489-45c0-b0cb-3da3723fea86" />
+![Tools_320x100](https://github.com/user-attachments/assets/a352c768-bf84-4c51-ba54-458b863992cf)
+
+![Thriving_320x100](https://github.com/user-attachments/assets/0af2378d-ccad-4748-8243-c0597ec4cce3)
+
+![Save_320x100](https://github.com/user-attachments/assets/3fe0b3d8-eabf-43c1-8f26-13ad22d4fec2)
+![Surveyed_320x100](https://github.com/user-attachments/assets/a2124dbf-2f17-46c7-8258-3ca18677037e)
+
+![Survey_320x100](https://github.com/user-attachments/assets/36be100b-52fb-40c7-84d8-09a0c5bedd74)
+
+![Stat_320x100 (1)](https://github.com/user-attachments/assets/93e46a20-4ab6-4f6b-b0da-18867da248e
+![Stat_320x100](https://github.com/user-attachments/assets/0796def4-d6f6-4b30-961b-5e070cbda9f7)
+7)
+
+
 ![churchlawyers-resource-320x100](https://github.com/user-attachments/assets/7537fddb-fc7d-47c7-80b5-fff608201d4c)
-<img width="320" height="100" alt="churchlawyers-resource-320x100" src="https://github.com/user-attachments/assets/f51a780c-d262-454a-b5d4-9f6686e9771e" />
+<img width="320" height="100" alt="churchlawyers-resource-320x100" src="https://github.com/user
+![SOTCW_320x100](https://github.com/user-attachments/assets/ffc7e425-01cf-4d5f-9c1d-39349d5f6919)
+-attachments/assets/f51a780c-d262-454a-b5d4-9f6686e9771e" />
+![BCW-bullets-320x100](https://github.com/user-attachments/assets/de0990b3-5599-436c-a9
+![Report_320x100](https://github.com/user-attachments/assets/839ce282-5849-46e5-970f-9aea52dbb740)
+6d-87570b3e7db6)
+![BCW-engaged-320x100](https://github.com/user-attachments/asset
+![Improve_320x100](https://github.com/user-attachments/assets/9dbe36ea-33c9-4c12-b387-6933207268fc)
+
+![Engage_320x100](https://github.com/user-attachments/assets/bd1ae0b4-2ca1-4970-89dc-7970846d4f75)
+![Essential_320x100](https://github.com/user-attachments/assets/6bf36e0d-87a1-4cf6-9f87-286b3c206684)
+![Get_320x100](https://github.com/user-attachments/assets/b2e76961-35d3-4388-9856-006fd2824c5e)
+s/a8ecc1af-bb21-4f78-a547-9df164be18b8)
