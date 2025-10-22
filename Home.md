@@ -38,3 +38,4 @@ Welcome to the Client-Past-Campaigns wiki!
 ![Surveyed_320x100](https://github.com/user-attachments/assets/6afa0aca-64e2-4c2b-8d48-e4c6c4cbbe84)
 ![Thriving_320x100](https://github.com/user-attachments/assets/acf3fc34-5ed9-4c4b-a3c7-daec8bf82c61)
 ![Tools_320x100](https://github.com/user-attachments/assets/79c441a4-b58e-4c05-9130-24b9a45a4851)
+![churchlawyers-resource-320x100 (1)](https://github.com/user-attachments/assets/c007de7d-3839-4e52-91c5-a7ced929ceba)
